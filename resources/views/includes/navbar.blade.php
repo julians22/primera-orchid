@@ -210,7 +210,7 @@
                     if (!mobileOpen) productOpen = false;
                     searchOpen = false;
                 "
-                class="flex flex-col justify-center gap-1.5 w-8"
+                class="z-[70] relative flex flex-col justify-center gap-1.5 w-8"
                 aria-label="Toggle menu"
             >
                 <span
@@ -252,7 +252,7 @@
 
             {{-- Mobile Search --}}
             <div
-                class="top-0 right-0 z-[60] absolute pt-2 w-full h-24"
+                class="hidden lg:block top-0 right-0 z-[60] absolute pt-2 w-full h-24"
                 @click.outside="searchOpen = false"
             >
                 <div

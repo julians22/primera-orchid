@@ -66,7 +66,7 @@
             </div>
 
             <!-- Button See More -->
-            <div>
+            <div x-intersect:enter="shown = true" x-intersect:leave="shown = false" x-data="{ shown: false }">
                 <a href="{{ route('article.index') }}" class="group flex items-center space-x-4 px-6 py-3 border border-everglade rounded-full w-max text-everglade"
                     :class="shown ? 'animate-up-in' : 'animate-up-out'"
                 >

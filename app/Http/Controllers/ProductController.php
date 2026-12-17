@@ -8,7 +8,7 @@ use App\Models\PageSetting;
 
 class ProductController extends Controller
 {
-    public function index() 
+    public function index()
     {
         $locale = app()->getLocale();
         $collections = Collection::all();
@@ -60,7 +60,7 @@ class ProductController extends Controller
         ];
     }
 
-    public function collection(string $collection) 
+    public function collection(string $collection)
     {
         $locale = app()->getLocale();
 
@@ -76,7 +76,7 @@ class ProductController extends Controller
         return view('pages.products.collection', compact('collection', 'collections'));
     }
 
-    public function show(string $product) 
+    public function show(string $product)
     {
         $locale = app()->getLocale();
 

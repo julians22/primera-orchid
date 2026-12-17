@@ -75,7 +75,7 @@
                             ? "Halo, saya tertarik dengan produk {$productName}"
                             : "Hello, I am interested in {$productName}";
                     @endphp
-                    
+
                     <a href="{{ whatsapp_link('6282218181660', $message) }}" target="_blank">
                         <button
                             class="inline-flex justify-center lg:justify-start items-center gap-x-3 bg-white hover:bg-everglade-dark px-4 py-2 border border-everglade rounded-full w-full font-semibold text-everglade text-lg cursor-pointer">
@@ -94,7 +94,7 @@
 
 </section>
 
-<section class="relative py-10 min-h-36">
+{{-- <section class="relative py-10 min-h-36">
 
     <!-- You might also like -->
     <div class="mx-auto container">
@@ -112,8 +112,6 @@
         </div>
     </div>
 
-    <x-collection-card-section :collections="$collections" />
-
-</section>
+</section> --}}
 
 @endsection
